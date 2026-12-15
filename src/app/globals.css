@@ -1,0 +1,47 @@
+/* Tailwind base, components, and utilities */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Brand color CSS variables */
+:root {
+  --blood-red: #B42332;
+  --health-green: #0F5132;
+  --care-cream: #F8F8F8;
+  --charcoal: #1F1F1F;
+  --white: #FFFFFF;
+}
+
+/* Hind Siliguri font for Bangla, Inter fallback for Latin/numerals */
+html[lang="bn"] {
+  font-family: 'Hind Siliguri', 'Inter', system-ui, sans-serif;
+}
+
+html[lang="en"] {
+  font-family: 'Inter', 'Hind Siliguri', system-ui, sans-serif;
+}
+
+/* Ensure Bangla line heights and no negative tracking */
+html[lang="bn"] * {
+  line-height: 1.75;
+}
+
+html[lang="bn"] h1, html[lang="bn"] h2, html[lang="bn"] h3, html[lang="bn"] h4, html[lang="bn"] h5, html[lang="bn"] h6 {
+  line-height: 1.4;
+}
+
+/* Inter font for English */
+html[lang="en"] * {
+  font-family: 'Inter', 'Hind Siliguri', system-ui, sans-serif;
+}
+
+/* Reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

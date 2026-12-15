@@ -1,0 +1,110 @@
+
+> roktodan-web@0.1.0 build
+> next build
+
+  ▲ Next.js 14.2.5
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully
+   Linting and checking validity of types ...
+ ⨯ ESLint must be installed in order to run during builds: npm install --save-dev eslint
+   Collecting page data ...
+   Generating static pages (0/29) ...
+   Generating static pages (7/29) 
+u [Error]: ENVIRONMENT_FALLBACK
+    at H:\web\RoktoDan\roktodan-web\.next\server\chunks\673.js:31:50528
+    at t.useTranslations (H:\web\RoktoDan\roktodan-web\.next\server\chunks\673.js:31:50786)
+    at H:\web\RoktoDan\roktodan-web\.next\server\chunks\673.js:31:15439
+    at b (H:\web\RoktoDan\roktodan-web\.next\server\chunks\126.js:1:2642)
+    at nj (H:\web\RoktoDan\roktodan-web\node_modules\next\dist\compiled\next-server\app-page.runtime.prod.js:12:46251)
+    at nM (H:\web\RoktoDan\roktodan-web\node_modules\next\dist\compiled\next-server\app-page.runtime.prod.js:12:47571)
+    at nM (H:\web\RoktoDan\roktodan-web\node_modules\next\dist\compiled\next-server\app-page.runtime.prod.js:12:61546)
+    at nN (H:\web\RoktoDan\roktodan-web\node_modules\next\dist\compiled\next-server\app-page.runtime.prod.js:12:64546)
+    at nB (H:\web\RoktoDan\roktodan-web\node_modules\next\dist\compiled\next-server\app-page.runtime.prod.js:12:67538)
+    at nD (H:\web\RoktoDan\roktodan-web\node_modules\next\dist\compiled\next-server\app-page.runtime.prod.js:12:66680) {
+  code: 'ENVIRONMENT_FALLBACK',
+  originalMessage: undefined
+}
+u [Error]: ENVIRONMENT_FALLBACK
+    at H:\web\RoktoDan\roktodan-web\.next\server\chunks\673.js:31:50528
+    at t.useTranslations (H:\web\RoktoDan\roktodan-web\.next\server\chunks\673.js:31:50786)
+    at H:\web\RoktoDan\roktodan-web\.next\server\chunks\673.js:31:15439
+    at b (H:\web\RoktoDan\roktodan-web\.next\server\chunks\126.js:1:2642)
+    at nj (H:\web\RoktoDan\roktodan-web\node_modules\next\dist\compiled\next-server\app-page.runtime.prod.js:12:46251)
+    at nM (H:\web\RoktoDan\roktodan-web\node_modules\next\dist\compiled\next-server\app-page.runtime.prod.js:12:47571)
+    at nM (H:\web\RoktoDan\roktodan-web\node_modules\next\dist\compiled\next-server\app-page.runtime.prod.js:12:61546)
+    at nN (H:\web\RoktoDan\roktodan-web\node_modules\next\dist\compiled\next-server\app-page.runtime.prod.js:12:64546)
+    at nB (H:\web\RoktoDan\roktodan-web\node_modules\next\dist\compiled\next-server\app-page.runtime.prod.js:12:67538)
+    at nD (H:\web\RoktoDan\roktodan-web\node_modules\next\dist\compiled\next-server\app-page.runtime.prod.js:12:66680) {
+  code: 'ENVIRONMENT_FALLBACK',
+  originalMessage: undefined
+}
+   Generating static pages (14/29) 
+u [Error]: ENVIRONMENT_FALLBACK
+    at H:\web\RoktoDan\roktodan-web\.next\server\chunks\673.js:31:50528
+    at t.useTranslations (H:\web\RoktoDan\roktodan-web\.next\server\chunks\673.js:31:50786)
+    at H:\web\RoktoDan\roktodan-web\.next\server\chunks\673.js:31:15439
+    at b (H:\web\RoktoDan\roktodan-web\.next\server\chunks\126.js:1:2642)
+    at nj (H:\web\RoktoDan\roktodan-web\node_modules\next\dist\compiled\next-server\app-page.runtime.prod.js:12:46251)
+    at nM (H:\web\RoktoDan\roktodan-web\node_modules\next\dist\compiled\next-server\app-page.runtime.prod.js:12:47571)
+    at nM (H:\web\RoktoDan\roktodan-web\node_modules\next\dist\compiled\next-server\app-page.runtime.prod.js:12:61546)
+    at nN (H:\web\RoktoDan\roktodan-web\node_modules\next\dist\compiled\next-server\app-page.runtime.prod.js:12:64546)
+    at nB (H:\web\RoktoDan\roktodan-web\node_modules\next\dist\compiled\next-server\app-page.runtime.prod.js:12:67538)
+    at nD (H:\web\RoktoDan\roktodan-web\node_modules\next\dist\compiled\next-server\app-page.runtime.prod.js:12:66680) {
+  code: 'ENVIRONMENT_FALLBACK',
+  originalMessage: undefined
+}
+   Generating static pages (21/29) 
+ ✓ Generating static pages (29/29)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                              Size     First Load JS
+┌ ○ /_not-found                          871 B            88 kB
+├ ● /[locale]                            1.83 kB        96.5 kB
+├   ├ /bn
+├   └ /en
+├ ● /[locale]/about                      141 B          87.3 kB
+├   ├ /bn/about
+├   └ /en/about
+├ ● /[locale]/admin                      3.06 kB         137 kB
+├   ├ /bn/admin
+├   └ /en/admin
+├ ● /[locale]/dashboard                  4.79 kB         126 kB
+├   ├ /bn/dashboard
+├   └ /en/dashboard
+├ ● /[locale]/dashboard/profile          4.42 kB         142 kB
+├   ├ /bn/dashboard/profile
+├   └ /en/dashboard/profile
+├ ● /[locale]/dashboard/settings         141 B          87.3 kB
+├   ├ /bn/dashboard/settings
+├   └ /en/dashboard/settings
+├ ● /[locale]/login                      3.45 kB         163 kB
+├   ├ /bn/login
+├   └ /en/login
+├ ● /[locale]/register                   3.45 kB         163 kB
+├   ├ /bn/register
+├   └ /en/register
+├ ● /[locale]/verify-otp                 9.56 kB         138 kB
+├   ├ /bn/verify-otp
+├   └ /en/verify-otp
+├ ƒ /api/auth/csrf                       0 B                0 B
+├ ƒ /api/auth/logout                     0 B                0 B
+├ ƒ /api/auth/logout-all                 0 B                0 B
+├ ƒ /api/auth/me                         0 B                0 B
+├ ƒ /api/auth/otp-request                0 B                0 B
+├ ƒ /api/auth/refresh                    0 B                0 B
+├ ƒ /api/auth/verify                     0 B                0 B
+└ ƒ /api/profile                         0 B                0 B
++ First Load JS shared by all            87.1 kB
+  ├ chunks/23-51329decec40a10f.js        31.5 kB
+  ├ chunks/fd9d1056-e0368d01713aa2a4.js  53.6 kB
+  └ other shared chunks (total)          1.95 kB
+
+
+ƒ Middleware                             40.5 kB
+
+○  (Static)   prerendered as static content
+●  (SSG)      prerendered as static HTML (uses getStaticProps)
+ƒ  (Dynamic)  server-rendered on demand
+

@@ -1,0 +1,20 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/auth/csrf/route": "app/api/auth/csrf/route.js",
+  "/api/auth/logout-all/route": "app/api/auth/logout-all/route.js",
+  "/api/auth/logout/route": "app/api/auth/logout/route.js",
+  "/api/auth/me/route": "app/api/auth/me/route.js",
+  "/api/auth/otp-request/route": "app/api/auth/otp-request/route.js",
+  "/api/auth/refresh/route": "app/api/auth/refresh/route.js",
+  "/api/auth/verify/route": "app/api/auth/verify/route.js",
+  "/api/profile/route": "app/api/profile/route.js",
+  "/[locale]/about/page": "app/[locale]/about/page.js",
+  "/[locale]/admin/page": "app/[locale]/admin/page.js",
+  "/[locale]/login/page": "app/[locale]/login/page.js",
+  "/[locale]/page": "app/[locale]/page.js",
+  "/[locale]/register/page": "app/[locale]/register/page.js",
+  "/[locale]/verify-otp/page": "app/[locale]/verify-otp/page.js",
+  "/[locale]/dashboard/page": "app/[locale]/dashboard/page.js",
+  "/[locale]/dashboard/settings/page": "app/[locale]/dashboard/settings/page.js",
+  "/[locale]/dashboard/profile/page": "app/[locale]/dashboard/profile/page.js"
+}
